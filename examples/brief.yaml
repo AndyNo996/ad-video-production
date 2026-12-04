@@ -1,0 +1,35 @@
+# 公开文字演练：这是虚构练习任务，不是实际项目或广告成绩。
+# 不附产品图片，因此可以拆文字分镜，不能验证产品外观或生成完成状态。
+task_name: "桌面摆件商品短片练习"
+requested_stage: "只拆文字分镜和整理待核对项"
+product:
+  description: "桌面角色摆件"
+  reference_status: "未提供图片；外观以用户后续确认的正式图为准"
+  rules:
+    - "有无底座、配件和产品结构以正式参考为准"
+    - "实际生图前必须传入正式图像参考"
+timeline:
+  duration_seconds: 12
+  transitions: "硬切；无镜头重叠"
+  shots:
+    - id: "S01"
+      start_seconds: 0
+      end_seconds: 4
+      content: "桌面全景，展示商品整体"
+    - id: "S02"
+      start_seconds: 4
+      end_seconds: 8
+      content: "商品细节近景，画面不添加新配件"
+    - id: "S03"
+      start_seconds: 8
+      end_seconds: 12
+      content: "回到完整商品，留出后期标题位置"
+existing_assets: []
+audio: "本次不制作音频"
+output:
+  type: "文字镜头表"
+  include: ["镜头时间", "画面内容", "素材来源", "需要的参考", "待核对项"]
+authorization:
+  paid_generation: false
+  business_writeback: false
+  public_publish: false
